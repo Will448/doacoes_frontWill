@@ -57,7 +57,7 @@ Supabase para autenticação e banco de dados
 Render para hospedagem da API
 
 
-🧩 Arquitetura organizada em models, services, screens e widgets
+🧩 Arquitetura organizada em models, services, screens e widgets                                                                                             
 🏗️ Estrutura do Projeto
 ## 📂 Estrutura do Projeto
 
