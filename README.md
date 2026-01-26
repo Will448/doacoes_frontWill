@@ -59,9 +59,13 @@ Render para hospedagem da API
 
 🧩 Arquitetura organizada em models, services, screens e widgets
 🏗️ Estrutura do Projeto
+## 📂 Estrutura do Projeto
+
+```text
 lib/
 ├── model/
 │   └── qr_model.dart
+│
 ├── screens/
 │   ├── create_campaign.dart
 │   ├── create_donation.dart
@@ -78,11 +82,12 @@ lib/
 │   ├── donation_service.dart
 │   ├── google_auth_service.dart
 │   ├── groq_service.dart
-│   ├── qr_service.dart
 │   └── registration_service.dart
 │
 └── widgets/
-    └── (componentes reutilizáveis)
+    └── componentes reutilizáveis
+```
+
 🧪 Operações CRUD
 O sistema implementa CRUD completo para:
 Usuários
